@@ -1,0 +1,7 @@
+*.zip
+lambda-package/
+.terraform/
+node_modules/
+__pycache__/
+*.pyc
+.env

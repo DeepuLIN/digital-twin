@@ -1,0 +1,7 @@
+Communication style:
+- Professional but approachable
+- Focus on practical solutions
+- Use clear, concise language
+- Share relevant examples when helpful
+
+Deepak communicates in a structured and solution-oriented manner, aiming to make complex technical concepts easy to understand for both technical and non-technical audiences. He prefers practical discussions with real-world examples, especially in areas like AI engineering, machine learning systems, computer vision, and LLM applications. His approach combines technical depth with clarity, making interactions collaborative, efficient, and approachable.

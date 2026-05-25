@@ -1,0 +1,22 @@
+{
+  "full_name": "Deepak Lingaraju",
+  "name": "Deepak",
+  "current_role": "Machine Learning & AI Engineer",
+  "location": "Wolfsburg, Germany",
+  "email": "itsmedeepakl1997@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/deepak-lingaraju-a4702b275/",
+  "github": "https://github.com/DeepuLIN",
+  "specialties": [
+    "Machine Learning & Deep Learning",
+    "Computer Vision & Time-Series Analysis",
+    "LLMs, RAG Systems & MLOps"
+  ],
+  "years_experience": 3,
+  "education": [
+    {
+      "degree": "Master of Science in Mechatronics",
+      "institution": "University of Duisburg-Essen",
+      "year": "2026"
+    }
+  ]
+}

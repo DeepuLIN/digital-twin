@@ -1,0 +1,22 @@
+[
+  {
+    "role": "user",
+    "content": "hI MY NAME IS ALEX",
+    "timestamp": "2026-05-25T17:57:40.074226"
+  },
+  {
+    "role": "assistant",
+    "content": "Hi Alex, nice to meet you! I'm Deepak. Thanks for stopping by my website.\n\nHow can I help you today?",
+    "timestamp": "2026-05-25T17:57:40.074235"
+  },
+  {
+    "role": "user",
+    "content": "what's my name?",
+    "timestamp": "2026-05-25T17:57:50.268335"
+  },
+  {
+    "role": "assistant",
+    "content": "You just told me! Your name is Alex.",
+    "timestamp": "2026-05-25T17:57:50.268343"
+  }
+]
